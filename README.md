@@ -36,10 +36,8 @@
 ![Static Badge](https://img.shields.io/badge/TypeScript-0?style=flat-square&logo=typescript&logoColor=%23fff&labelColor=%233178C6&color=%233178C6)
 ![Static Badge](https://img.shields.io/badge/JavaScript-0?style=flat-square&logo=javascript&logoColor=%23000&labelColor=%23F7DF1E&color=%23F7DF1E)
 ![Static Badge](https://img.shields.io/badge/TailwindCss-0?style=flat-square&logo=tailwindcss&logoColor=%23fff&labelColor=%2306B6D4&color=%2306B6D4)
-![Static Badge](https://img.shields.io/badge/Sass-0?style=flat-square&logo=sass&logoColor=%23fff&labelColor=%23CC6699&color=%23CC6699)
 ![Static Badge](https://img.shields.io/badge/ReactQuery-0?style=flat-square&logo=reactquery&logoColor=%23fff&labelColor=%23FF4154&color=%23FF4154)
 ![Static Badge](https://img.shields.io/badge/Axios-0?style=flat-square&logo=axios&logoColor=%23fff&labelColor=%235A29E4&color=%235A29E4)
-![Static Badge](https://img.shields.io/badge/Vue.js-0?style=flat-square&logo=vuedotjs&logoColor=%23fff&labelColor=%234FC08D&color=%234FC08D)
 ![Static Badge](https://img.shields.io/badge/jQuery-0?style=flat-square&logo=jquery&logoColor=%23fff&labelColor=%230769AD&color=%230769AD)
 
 #### DATABASE
@@ -51,9 +49,7 @@
 
 #### INFRA & TOOL
 ![Static Badge](https://img.shields.io/badge/Docker-0?style=flat-square&logo=docker&logoColor=%23fff&labelColor=%232496ED&color=%232496ED)
-![Static Badge](https://img.shields.io/badge/AWS-%23171d26?style=flat-square&color=%23171d26)
 ![Static Badge](https://img.shields.io/badge/GitHub%20Actions-0?style=flat-square&logo=githubactions&logoColor=%23fff&labelColor=%232088FF&color=%232088FF)
-![Static Badge](https://img.shields.io/badge/firebase-%23171d26?style=flat-square&logo=firebase&color=%23DD2C00)
 
 
 
